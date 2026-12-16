@@ -1,0 +1,71 @@
+apiVersion: v1
+kind: Secret
+metadata:
+  name: mysql-pass
+  namespace: roboshop
+  labels:
+    project: roboshop
+    category: mysql
+    environemnt: dev
+    tier: database
+type: Opaque    
+data:
+  MYSQL_ROOT_PASSWORD: "Um9ib3Nob3BAMQo="
+
+---
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mysql
+  namespace: roboshop
+  labels:
+    project: roboshop
+    category: mysql
+    environemnt: dev
+    tier: database
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      project: roboshop
+      category: mysql
+      environemnt: dev
+      tier: database
+template:
+  metadata:
+    labels:
+      project: roboshop
+      category: mysql
+      environemnt: dev
+      tier: database 
+  spec:
+    containers:
+    - name: mysql
+      image: sivpri/mysql:v1
+      envFrom:
+      - secretRef:
+          name: mysql             
+
+---
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: mysql
+  namespace: roboshop
+  labels:
+    project: roboshop
+    category: mysql
+    environemnt: dev
+    tier: database
+spec:
+  selector:
+    project: roboshop
+    category: mysql
+    environemnt: dev
+    tier: database
+  ports:
+  - protocol: TCP
+    port: 3306
+    targetPort: 3306      
