@@ -5,7 +5,7 @@ metadata:
   namespace: roboshop
   labels:
     project: roboshop
-    category: cart
+    category: redis
     tier: database
     environment: dev
 spec:
@@ -13,14 +13,14 @@ spec:
   selector:
     matchLabels:
       project: roboshop
-      category: cart
+      category: redis
       tier: database
       environment: dev
 template:
   metadata:
     labels:
       project: roboshop
-      category: cart
+      category: redis
       tier: database
       environment: dev
   spec: 
