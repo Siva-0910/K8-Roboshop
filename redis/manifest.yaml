@@ -37,7 +37,7 @@ metadata:
   namespace: roboshop
   labels:
     project: roboshop
-    category: cart
+    category: redis
     tier: database
     environment: dev
 spec:
