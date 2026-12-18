@@ -32,20 +32,20 @@ spec:
       category: mysql
       environemnt: dev
       tier: database
-template:
-  metadata:
-    labels:
-      project: roboshop
-      category: mysql
-      environemnt: dev
-      tier: database 
-  spec:
-    containers:
-    - name: mysql
-      image: sivpri/mysql:v1
-      envFrom:
-      - secretRef:
-          name: mysql             
+  template:
+    metadata:
+      labels:
+        project: roboshop
+        category: mysql
+        environemnt: dev
+        tier: database 
+    spec:
+      containers:
+      - name: mysql
+        image: sivpri/mysql:v1
+        envFrom:
+        - secretRef:
+            name: mysql             
 
 ---
 
