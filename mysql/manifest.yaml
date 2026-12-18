@@ -10,7 +10,7 @@ metadata:
     tier: database
 type: Opaque    
 data:
-  MYSQL_ROOT_PASSWORD: "Um9ib3Nob3BAMQo=="
+  MYSQL_ROOT_PASSWORD: "Um9ib3Nob3BAMQ=="
 
 ---
 
