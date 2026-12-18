@@ -45,7 +45,7 @@ spec:
       - name: cart
         image: sivpri/cart:v1
         envFrom:
-        - ConfigMapRef:
+        - configMapRef:
             name: cart
 
 ---
