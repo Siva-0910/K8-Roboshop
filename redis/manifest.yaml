@@ -43,7 +43,7 @@ metadata:
 spec:
   selector:
     project: roboshop
-    category: cart
+    category: redis
     tier: database
     environment: dev 
   ports:
