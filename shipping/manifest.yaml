@@ -32,17 +32,17 @@ spec:
       category: shipping
       environemnt: dev
       tier: backend    
-template:
-  metadata:
-    labels:
-      project: roboshop
-      category: shipping
-      environemnt: dev
-      tier: backend
-  spec:
-    containers:
-    - name: shipping
-      image: sivpri/shiping:v1
+  template:
+    metadata:
+      labels:
+        project: roboshop
+        category: shipping
+        environemnt: dev
+        tier: backend
+    spec:
+      containers:
+      - name: shipping
+        image: sivpri/shiping:v1
 
 ---
 
