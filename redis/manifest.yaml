@@ -16,17 +16,17 @@ spec:
       category: redis
       tier: database
       environment: dev
-template:
-  metadata:
-    labels:
-      project: roboshop
-      category: redis
-      tier: database
-      environment: dev
-  spec: 
-    containers:
-    - name: redis
-      image: redis:7.0
+  template:
+    metadata:
+      labels:
+        project: roboshop
+        category: redis
+        tier: database
+        environment: dev
+    spec: 
+      containers:
+      - name: redis
+        image: redis:7.0
 
 ---
 
