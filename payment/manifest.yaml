@@ -68,7 +68,7 @@ spec:
         - congigMapRef:
             name: payment
         - secretRef:
-            name: payment    
+            name: payment 
 
 ---
 
