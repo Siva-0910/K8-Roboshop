@@ -52,23 +52,23 @@ spec:
       category: payment
       environemnt: dev
       tier: backend
-  template:
-    metadata:
-      name: payment
-      labels:
-        project: roboshop
-        category: payment
-        environemnt: dev
-        tier: backend 
-    spec:
-      containers:
-      - name: payment
-        image: sivpri/payment:v1
-        envFrom:
-        - congigMapRef:
-            name: payment
-        - secretRef:
-            name: payment    
+    template:
+      metadata:
+        name: payment
+        labels:
+          project: roboshop
+          category: payment
+          environemnt: dev
+          tier: backend 
+      spec:
+        containers:
+        - name: payment
+          image: sivpri/payment:v1
+          envFrom:
+          - congigMapRef:
+              name: payment
+          - secretRef:
+              name: payment    
 
 ---
 
